@@ -1,3 +1,4 @@
+import math
 def isTriangle(a, b, c):
     if (a+b>c) and (a+c>b) and (b+c>a):
         return True
@@ -7,9 +8,7 @@ def isTriangle(a, b, c):
 a, b, c = map(int,input().split())
 if (isTriangle(a,b,c) == False):
     print("Khong phai la ba canh cua tam giac")
-if (a*a+b*b==c*c):
-    print(f"{a*b/2:.1f}")
-if (a*a+c*c==b*b):
-    print(f"{a*c/2:.1f}")       
-if (b*b+c*c==a*a):
-    print(f"{c*b/2:.1f}")
+else:
+    p = (a+b+c)/2
+    S = math.sqrt(p*(p-a)*(p-b)*(p-c))
+    print(S)

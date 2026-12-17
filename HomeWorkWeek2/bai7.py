@@ -1,2 +1,2 @@
 s = input()
-print(s[4],s[9])
+print(s[4],s[8])
